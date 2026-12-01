@@ -57,7 +57,7 @@ module block_0 #(
   output [3:0] o_register_4_bit_field_0,
   input [3:0] i_register_4_bit_field_1_set,
   output [3:0] o_register_4_bit_field_1,
-  output [3:0] o_register_4_bit_field_1_unmasked,
+  output [3:0] o_register_4_bit_field_1_masked,
   input [3:0] i_register_4_bit_field_3_clear,
   output [3:0] o_register_4_bit_field_3,
   input i_register_5_bit_field_0_clear,
@@ -83,12 +83,12 @@ module block_0 #(
   output [3:0] o_register_6_bit_field_0,
   input [3:0] i_register_6_bit_field_1_set,
   output [3:0] o_register_6_bit_field_1,
-  output [3:0] o_register_6_bit_field_1_unmasked,
+  output [3:0] o_register_6_bit_field_1_masked,
   input [3:0] i_register_6_bit_field_3_set,
   output [3:0] o_register_6_bit_field_3,
   input [3:0] i_register_6_bit_field_4_set,
   output [3:0] o_register_6_bit_field_4,
-  output [3:0] o_register_6_bit_field_4_unmasked,
+  output [3:0] o_register_6_bit_field_4_masked,
   input [3:0] i_register_6_bit_field_6_clear,
   output [3:0] o_register_6_bit_field_6,
   input [3:0] i_register_6_bit_field_7_clear,
@@ -271,7 +271,7 @@ module block_0 #(
         .i_value            ({4{1'b0}}),
         .i_mask             ({4{1'b1}}),
         .o_value            (o_register_0_bit_field_0),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_1
@@ -299,7 +299,7 @@ module block_0 #(
         .i_value            ({4{1'b0}}),
         .i_mask             ({4{1'b1}}),
         .o_value            (o_register_0_bit_field_1),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_2
@@ -327,7 +327,7 @@ module block_0 #(
         .i_value            ({1{1'b0}}),
         .i_mask             ({1{1'b1}}),
         .o_value            (o_register_0_bit_field_2),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_3
@@ -355,7 +355,7 @@ module block_0 #(
         .i_value            ({2{1'b0}}),
         .i_mask             ({2{1'b1}}),
         .o_value            (o_register_0_bit_field_3),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_4
@@ -382,7 +382,7 @@ module block_0 #(
         .i_value            ({2{1'b0}}),
         .i_mask             ({2{1'b1}}),
         .o_value            (o_register_0_bit_field_4),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_5
@@ -409,7 +409,7 @@ module block_0 #(
         .i_value            ({2{1'b0}}),
         .i_mask             ({2{1'b1}}),
         .o_value            (o_register_0_bit_field_5),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_6
@@ -437,7 +437,7 @@ module block_0 #(
         .i_value            (i_register_0_bit_field_6),
         .i_mask             ({2{1'b1}}),
         .o_value            (o_register_0_bit_field_6),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
   end endgenerate
@@ -501,7 +501,7 @@ module block_0 #(
         .i_value            ({1{1'b0}}),
         .i_mask             ({1{1'b1}}),
         .o_value            (o_register_1),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
   end endgenerate
@@ -565,7 +565,7 @@ module block_0 #(
         .i_value            (i_register_2_bit_field_0),
         .i_mask             ({4{1'b1}}),
         .o_value            (),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_1
@@ -592,7 +592,7 @@ module block_0 #(
         .i_value            (8'hab),
         .i_mask             ({8{1'b1}}),
         .o_value            (),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_2
@@ -620,7 +620,7 @@ module block_0 #(
         .i_value            ({4{1'b0}}),
         .i_mask             ({4{1'b1}}),
         .o_value            (o_register_2_bit_field_2),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_3
@@ -648,7 +648,7 @@ module block_0 #(
         .i_value            ({4{1'b0}}),
         .i_mask             ({4{1'b1}}),
         .o_value            (o_register_2_bit_field_3),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
   end endgenerate
@@ -713,7 +713,7 @@ module block_0 #(
         .i_value            ({4{1'b0}}),
         .i_mask             ({4{1'b1}}),
         .o_value            (o_register_3_bit_field_0),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_1
@@ -742,7 +742,7 @@ module block_0 #(
         .i_value            ({4{1'b0}}),
         .i_mask             ({4{1'b1}}),
         .o_value            (o_register_3_bit_field_1),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_2
@@ -844,7 +844,7 @@ module block_0 #(
         .i_value            ({4{1'b0}}),
         .i_mask             ({4{1'b1}}),
         .o_value            (o_register_4_bit_field_0),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_1
@@ -874,7 +874,7 @@ module block_0 #(
         .i_value            ({4{1'b0}}),
         .i_mask             (w_register_value[0+:4]),
         .o_value            (o_register_4_bit_field_1),
-        .o_value_unmasked   (o_register_4_bit_field_1_unmasked)
+        .o_value_masked     (o_register_4_bit_field_1_masked)
       );
     end
     if (1) begin : g_bit_field_2
@@ -902,7 +902,7 @@ module block_0 #(
         .i_value            (w_register_value[264+:4]),
         .i_mask             ({4{1'b1}}),
         .o_value            (),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_3
@@ -931,7 +931,7 @@ module block_0 #(
         .i_value            ({4{1'b0}}),
         .i_mask             ({4{1'b1}}),
         .o_value            (o_register_4_bit_field_3),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
   end endgenerate
@@ -995,7 +995,7 @@ module block_0 #(
         .i_value            ({2{1'b0}}),
         .i_mask             ({2{1'b1}}),
         .o_value            (o_register_5_bit_field_0),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_1
@@ -1023,7 +1023,7 @@ module block_0 #(
         .i_value            ({2{1'b0}}),
         .i_mask             ({2{1'b1}}),
         .o_value            (o_register_5_bit_field_1),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_2
@@ -1051,7 +1051,7 @@ module block_0 #(
         .i_value            ({2{1'b0}}),
         .i_mask             ({2{1'b1}}),
         .o_value            (o_register_5_bit_field_2),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_3
@@ -1079,7 +1079,7 @@ module block_0 #(
         .i_value            ({2{1'b0}}),
         .i_mask             ({2{1'b1}}),
         .o_value            (o_register_5_bit_field_3),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_4
@@ -1106,7 +1106,7 @@ module block_0 #(
         .i_value            ({2{1'b0}}),
         .i_mask             ({2{1'b1}}),
         .o_value            (o_register_5_bit_field_4),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_5
@@ -1133,7 +1133,7 @@ module block_0 #(
         .i_value            ({2{1'b0}}),
         .i_mask             ({2{1'b1}}),
         .o_value            (o_register_5_bit_field_5),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_6
@@ -1161,7 +1161,7 @@ module block_0 #(
         .i_value            ({2{1'b0}}),
         .i_mask             ({2{1'b1}}),
         .o_value            (o_register_5_bit_field_6),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_7
@@ -1189,7 +1189,7 @@ module block_0 #(
         .i_value            ({2{1'b0}}),
         .i_mask             ({2{1'b1}}),
         .o_value            (o_register_5_bit_field_7),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_8
@@ -1217,7 +1217,7 @@ module block_0 #(
         .i_value            ({2{1'b0}}),
         .i_mask             ({2{1'b1}}),
         .o_value            (o_register_5_bit_field_8),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_9
@@ -1245,7 +1245,7 @@ module block_0 #(
         .i_value            ({2{1'b0}}),
         .i_mask             ({2{1'b1}}),
         .o_value            (o_register_5_bit_field_9),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_10
@@ -1273,7 +1273,7 @@ module block_0 #(
         .i_value            ({2{1'b0}}),
         .i_mask             ({2{1'b1}}),
         .o_value            (o_register_5_bit_field_10),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_11
@@ -1301,7 +1301,7 @@ module block_0 #(
         .i_value            ({2{1'b0}}),
         .i_mask             ({2{1'b1}}),
         .o_value            (o_register_5_bit_field_11),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
   end endgenerate
@@ -1367,7 +1367,7 @@ module block_0 #(
         .i_value            ({4{1'b0}}),
         .i_mask             ({4{1'b1}}),
         .o_value            (o_register_6_bit_field_0),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_1
@@ -1397,7 +1397,7 @@ module block_0 #(
         .i_value            ({4{1'b0}}),
         .i_mask             (w_register_value[0+:4]),
         .o_value            (o_register_6_bit_field_1),
-        .o_value_unmasked   (o_register_6_bit_field_1_unmasked)
+        .o_value_masked     (o_register_6_bit_field_1_masked)
       );
     end
     if (1) begin : g_bit_field_2
@@ -1425,7 +1425,7 @@ module block_0 #(
         .i_value            (w_register_value[388+:4]),
         .i_mask             ({4{1'b1}}),
         .o_value            (),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_3
@@ -1455,7 +1455,7 @@ module block_0 #(
         .i_value            ({4{1'b0}}),
         .i_mask             ({4{1'b1}}),
         .o_value            (o_register_6_bit_field_3),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_4
@@ -1485,7 +1485,7 @@ module block_0 #(
         .i_value            ({4{1'b0}}),
         .i_mask             (w_register_value[0+:4]),
         .o_value            (o_register_6_bit_field_4),
-        .o_value_unmasked   (o_register_6_bit_field_4_unmasked)
+        .o_value_masked     (o_register_6_bit_field_4_masked)
       );
     end
     if (1) begin : g_bit_field_5
@@ -1513,7 +1513,7 @@ module block_0 #(
         .i_value            (w_register_value[400+:4]),
         .i_mask             ({4{1'b1}}),
         .o_value            (),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_6
@@ -1542,7 +1542,7 @@ module block_0 #(
         .i_value            ({4{1'b0}}),
         .i_mask             ({4{1'b1}}),
         .o_value            (o_register_6_bit_field_6),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_7
@@ -1571,7 +1571,7 @@ module block_0 #(
         .i_value            ({4{1'b0}}),
         .i_mask             ({4{1'b1}}),
         .o_value            (o_register_6_bit_field_7),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_8
@@ -1598,7 +1598,7 @@ module block_0 #(
         .i_value            ({4{1'b0}}),
         .i_mask             ({4{1'b1}}),
         .o_value            (o_register_6_bit_field_8),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_9
@@ -1625,7 +1625,7 @@ module block_0 #(
         .i_value            ({4{1'b0}}),
         .i_mask             ({4{1'b1}}),
         .o_value            (o_register_6_bit_field_9),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
   end endgenerate
@@ -1689,7 +1689,7 @@ module block_0 #(
         .i_value            ({4{1'b0}}),
         .i_mask             ({4{1'b1}}),
         .o_value            (o_register_7_bit_field_0),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_1
@@ -1717,7 +1717,7 @@ module block_0 #(
         .i_value            ({4{1'b0}}),
         .i_mask             ({4{1'b1}}),
         .o_value            (o_register_7_bit_field_1),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_2
@@ -1745,7 +1745,7 @@ module block_0 #(
         .i_value            ({4{1'b0}}),
         .i_mask             ({4{1'b1}}),
         .o_value            (o_register_7_bit_field_2),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_3
@@ -1773,7 +1773,7 @@ module block_0 #(
         .i_value            ({4{1'b0}}),
         .i_mask             ({4{1'b1}}),
         .o_value            (o_register_7_bit_field_3),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
   end endgenerate
@@ -1839,7 +1839,7 @@ module block_0 #(
         .i_value            ({4{1'b0}}),
         .i_mask             ({4{1'b1}}),
         .o_value            (o_register_8_bit_field_0),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_1
@@ -1868,7 +1868,7 @@ module block_0 #(
         .i_value            ({4{1'b0}}),
         .i_mask             ({4{1'b1}}),
         .o_value            (o_register_8_bit_field_1),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_2
@@ -1898,7 +1898,7 @@ module block_0 #(
         .i_value            ({4{1'b0}}),
         .i_mask             ({4{1'b1}}),
         .o_value            (o_register_8_bit_field_2),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_3
@@ -1927,7 +1927,7 @@ module block_0 #(
         .i_value            ({4{1'b0}}),
         .i_mask             ({4{1'b1}}),
         .o_value            (o_register_8_bit_field_3),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_4
@@ -1955,7 +1955,7 @@ module block_0 #(
         .i_value            ({4{1'b0}}),
         .i_mask             ({4{1'b1}}),
         .o_value            (o_register_8_bit_field_4),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_5
@@ -1983,7 +1983,7 @@ module block_0 #(
         .i_value            ({4{1'b0}}),
         .i_mask             ({4{1'b1}}),
         .o_value            (o_register_8_bit_field_5),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
   end endgenerate
@@ -2047,7 +2047,7 @@ module block_0 #(
         .i_value            ({2{1'b0}}),
         .i_mask             ({2{1'b1}}),
         .o_value            (o_register_9_bit_field_0),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_1
@@ -2075,7 +2075,7 @@ module block_0 #(
         .i_value            (i_register_9_bit_field_1),
         .i_mask             ({2{1'b1}}),
         .o_value            (),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_2
@@ -2104,7 +2104,7 @@ module block_0 #(
         .i_value            ({2{1'b0}}),
         .i_mask             ({2{1'b1}}),
         .o_value            (o_register_9_bit_field_2),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_3
@@ -2132,7 +2132,7 @@ module block_0 #(
         .i_value            (i_register_9_bit_field_3),
         .i_mask             ({2{1'b1}}),
         .o_value            (o_register_9_bit_field_3),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_4
@@ -2236,7 +2236,7 @@ module block_0 #(
             .i_value            ({2{1'b0}}),
             .i_mask             ({2{1'b1}}),
             .o_value            (o_register_10_bit_field_0[2*(4*i+j)+:2]),
-            .o_value_unmasked   ()
+            .o_value_masked     ()
           );
         end
       end
@@ -2267,7 +2267,7 @@ module block_0 #(
             .i_value            ({2{1'b0}}),
             .i_mask             ({2{1'b1}}),
             .o_value            (o_register_10_bit_field_1[2*(4*i+j)+:2]),
-            .o_value_unmasked   ()
+            .o_value_masked     ()
           );
         end
       end
@@ -2298,7 +2298,7 @@ module block_0 #(
             .i_value            ({2{1'b0}}),
             .i_mask             ({2{1'b1}}),
             .o_value            (o_register_10_bit_field_2[2*(4*i+j)+:2]),
-            .o_value_unmasked   ()
+            .o_value_masked     ()
           );
         end
       end
@@ -2376,7 +2376,7 @@ module block_0 #(
               .i_value            ({8{1'b0}}),
               .i_mask             ({8{1'b1}}),
               .o_value            (o_register_11_bit_field_0[8*(16*i+4*j+k)+:8]),
-              .o_value_unmasked   ()
+              .o_value_masked     ()
             );
           end
         end
@@ -2407,7 +2407,7 @@ module block_0 #(
               .i_value            ({8{1'b0}}),
               .i_mask             ({8{1'b1}}),
               .o_value            (o_register_11_bit_field_1[8*(16*i+4*j+k)+:8]),
-              .o_value_unmasked   ()
+              .o_value_masked     ()
             );
           end
         end
@@ -2478,7 +2478,7 @@ module block_0 #(
         .i_value            ({1{1'b0}}),
         .i_mask             ({1{1'b1}}),
         .o_value            (o_register_12_bit_field_0),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_1
@@ -2506,7 +2506,7 @@ module block_0 #(
         .i_value            ({1{1'b0}}),
         .i_mask             ({1{1'b1}}),
         .o_value            (o_register_12_bit_field_1),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
   end endgenerate
@@ -2575,7 +2575,7 @@ module block_0 #(
         .i_value            ({2{1'b0}}),
         .i_mask             ({2{1'b1}}),
         .o_value            (o_register_13_bit_field_0),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_1
@@ -2608,7 +2608,7 @@ module block_0 #(
         .i_value            (i_register_13_bit_field_1),
         .i_mask             ({2{1'b1}}),
         .o_value            (),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_2
@@ -2641,7 +2641,7 @@ module block_0 #(
         .i_value            ({2{1'b0}}),
         .i_mask             ({2{1'b1}}),
         .o_value            (o_register_13_bit_field_2),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_3
@@ -2674,7 +2674,7 @@ module block_0 #(
         .i_value            ({2{1'b0}}),
         .i_mask             ({2{1'b1}}),
         .o_value            (o_register_13_bit_field_3),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_4
@@ -2707,7 +2707,7 @@ module block_0 #(
         .i_value            ({2{1'b0}}),
         .i_mask             ({2{1'b1}}),
         .o_value            (o_register_13_bit_field_4),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_5
@@ -2740,7 +2740,7 @@ module block_0 #(
         .i_value            ({2{1'b0}}),
         .i_mask             ({2{1'b1}}),
         .o_value            (o_register_13_bit_field_5),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_6
@@ -2773,7 +2773,7 @@ module block_0 #(
         .i_value            ({2{1'b0}}),
         .i_mask             ({2{1'b1}}),
         .o_value            (o_register_13_bit_field_6),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_7
@@ -2806,7 +2806,7 @@ module block_0 #(
         .i_value            ({2{1'b0}}),
         .i_mask             ({2{1'b1}}),
         .o_value            (o_register_13_bit_field_7),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
     if (1) begin : g_bit_field_8
@@ -2839,7 +2839,7 @@ module block_0 #(
         .i_value            ({2{1'b0}}),
         .i_mask             ({2{1'b1}}),
         .o_value            (o_register_13_bit_field_8),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
   end endgenerate
@@ -2985,7 +2985,7 @@ module block_0 #(
         .i_value            (i_register_15_bit_field_0),
         .i_mask             ({1{1'b1}}),
         .o_value            (),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
   end endgenerate
@@ -3050,7 +3050,7 @@ module block_0 #(
         .i_value            ({1{1'b0}}),
         .i_mask             ({1{1'b1}}),
         .o_value            (o_register_16_bit_field_0),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
   end endgenerate
@@ -3114,7 +3114,7 @@ module block_0 #(
         .i_value            ({16{1'b0}}),
         .i_mask             ({16{1'b1}}),
         .o_value            (o_register_17_bit_field_0),
-        .o_value_unmasked   ()
+        .o_value_masked     ()
       );
     end
   end endgenerate

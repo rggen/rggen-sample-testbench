@@ -59,7 +59,7 @@ entity block_0 is
     o_register_4_bit_field_0: out std_logic_vector(3 downto 0);
     i_register_4_bit_field_1_set: in std_logic_vector(3 downto 0);
     o_register_4_bit_field_1: out std_logic_vector(3 downto 0);
-    o_register_4_bit_field_1_unmasked: out std_logic_vector(3 downto 0);
+    o_register_4_bit_field_1_masked: out std_logic_vector(3 downto 0);
     i_register_4_bit_field_3_clear: in std_logic_vector(3 downto 0);
     o_register_4_bit_field_3: out std_logic_vector(3 downto 0);
     i_register_5_bit_field_0_clear: in std_logic_vector(0 downto 0);
@@ -85,12 +85,12 @@ entity block_0 is
     o_register_6_bit_field_0: out std_logic_vector(3 downto 0);
     i_register_6_bit_field_1_set: in std_logic_vector(3 downto 0);
     o_register_6_bit_field_1: out std_logic_vector(3 downto 0);
-    o_register_6_bit_field_1_unmasked: out std_logic_vector(3 downto 0);
+    o_register_6_bit_field_1_masked: out std_logic_vector(3 downto 0);
     i_register_6_bit_field_3_set: in std_logic_vector(3 downto 0);
     o_register_6_bit_field_3: out std_logic_vector(3 downto 0);
     i_register_6_bit_field_4_set: in std_logic_vector(3 downto 0);
     o_register_6_bit_field_4: out std_logic_vector(3 downto 0);
-    o_register_6_bit_field_4_unmasked: out std_logic_vector(3 downto 0);
+    o_register_6_bit_field_4_masked: out std_logic_vector(3 downto 0);
     i_register_6_bit_field_6_clear: in std_logic_vector(3 downto 0);
     o_register_6_bit_field_6: out std_logic_vector(3 downto 0);
     i_register_6_bit_field_7_clear: in std_logic_vector(3 downto 0);
@@ -289,7 +289,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_0_bit_field_0,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_1: block
@@ -320,7 +320,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_0_bit_field_1,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_2: block
@@ -351,7 +351,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_0_bit_field_2,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_3: block
@@ -382,7 +382,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_0_bit_field_3,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_4: block
@@ -412,7 +412,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_0_bit_field_4,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_5: block
@@ -442,7 +442,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_0_bit_field_5,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_6: block
@@ -473,7 +473,7 @@ begin
           i_value           => i_register_0_bit_field_6,
           i_mask            => (others => '1'),
           o_value           => o_register_0_bit_field_6,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
   end block;
@@ -548,7 +548,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_1,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
   end block;
@@ -623,7 +623,7 @@ begin
           i_value           => i_register_2_bit_field_0,
           i_mask            => (others => '1'),
           o_value           => open,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_1: block
@@ -653,7 +653,7 @@ begin
           i_value           => slice(x"ab", 8, 0),
           i_mask            => (others => '1'),
           o_value           => open,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_2: block
@@ -684,7 +684,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_2_bit_field_2,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_3: block
@@ -715,7 +715,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_2_bit_field_3,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
   end block;
@@ -791,7 +791,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_3_bit_field_0,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_1: block
@@ -823,7 +823,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_3_bit_field_1,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_2: block
@@ -943,7 +943,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_4_bit_field_0,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_1: block
@@ -977,7 +977,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => register_value(3 downto 0),
           o_value           => o_register_4_bit_field_1,
-          o_value_unmasked  => o_register_4_bit_field_1_unmasked
+          o_value_masked    => o_register_4_bit_field_1_masked
         );
     end block;
     g_bit_field_2: block
@@ -1008,7 +1008,7 @@ begin
           i_value           => register_value(267 downto 264),
           i_mask            => (others => '1'),
           o_value           => open,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_3: block
@@ -1041,7 +1041,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_4_bit_field_3,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
   end block;
@@ -1116,7 +1116,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_5_bit_field_0,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_1: block
@@ -1147,7 +1147,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_5_bit_field_1,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_2: block
@@ -1178,7 +1178,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_5_bit_field_2,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_3: block
@@ -1209,7 +1209,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_5_bit_field_3,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_4: block
@@ -1239,7 +1239,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_5_bit_field_4,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_5: block
@@ -1269,7 +1269,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_5_bit_field_5,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_6: block
@@ -1300,7 +1300,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_5_bit_field_6,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_7: block
@@ -1331,7 +1331,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_5_bit_field_7,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_8: block
@@ -1362,7 +1362,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_5_bit_field_8,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_9: block
@@ -1393,7 +1393,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_5_bit_field_9,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_10: block
@@ -1424,7 +1424,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_5_bit_field_10,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_11: block
@@ -1455,7 +1455,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_5_bit_field_11,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
   end block;
@@ -1533,7 +1533,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_6_bit_field_0,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_1: block
@@ -1567,7 +1567,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => register_value(3 downto 0),
           o_value           => o_register_6_bit_field_1,
-          o_value_unmasked  => o_register_6_bit_field_1_unmasked
+          o_value_masked    => o_register_6_bit_field_1_masked
         );
     end block;
     g_bit_field_2: block
@@ -1598,7 +1598,7 @@ begin
           i_value           => register_value(391 downto 388),
           i_mask            => (others => '1'),
           o_value           => open,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_3: block
@@ -1632,7 +1632,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_6_bit_field_3,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_4: block
@@ -1666,7 +1666,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => register_value(3 downto 0),
           o_value           => o_register_6_bit_field_4,
-          o_value_unmasked  => o_register_6_bit_field_4_unmasked
+          o_value_masked    => o_register_6_bit_field_4_masked
         );
     end block;
     g_bit_field_5: block
@@ -1697,7 +1697,7 @@ begin
           i_value           => register_value(403 downto 400),
           i_mask            => (others => '1'),
           o_value           => open,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_6: block
@@ -1730,7 +1730,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_6_bit_field_6,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_7: block
@@ -1763,7 +1763,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_6_bit_field_7,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_8: block
@@ -1793,7 +1793,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_6_bit_field_8,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_9: block
@@ -1823,7 +1823,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_6_bit_field_9,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
   end block;
@@ -1898,7 +1898,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_7_bit_field_0,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_1: block
@@ -1929,7 +1929,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_7_bit_field_1,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_2: block
@@ -1960,7 +1960,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_7_bit_field_2,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_3: block
@@ -1991,7 +1991,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_7_bit_field_3,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
   end block;
@@ -2069,7 +2069,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_8_bit_field_0,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_1: block
@@ -2102,7 +2102,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_8_bit_field_1,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_2: block
@@ -2136,7 +2136,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_8_bit_field_2,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_3: block
@@ -2169,7 +2169,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_8_bit_field_3,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_4: block
@@ -2200,7 +2200,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_8_bit_field_4,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_5: block
@@ -2231,7 +2231,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_8_bit_field_5,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
   end block;
@@ -2306,7 +2306,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_9_bit_field_0,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_1: block
@@ -2337,7 +2337,7 @@ begin
           i_value           => i_register_9_bit_field_1,
           i_mask            => (others => '1'),
           o_value           => open,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_2: block
@@ -2369,7 +2369,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_9_bit_field_2,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_3: block
@@ -2400,7 +2400,7 @@ begin
           i_value           => i_register_9_bit_field_3,
           i_mask            => (others => '1'),
           o_value           => o_register_9_bit_field_3,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_4: block
@@ -2521,7 +2521,7 @@ begin
               i_value           => (others => '0'),
               i_mask            => (others => '1'),
               o_value           => o_register_10_bit_field_0(2*(4*i+j)+1 downto 2*(4*i+j)),
-              o_value_unmasked  => open
+              o_value_masked    => open
             );
         end generate;
       end block;
@@ -2555,7 +2555,7 @@ begin
               i_value           => (others => '0'),
               i_mask            => (others => '1'),
               o_value           => o_register_10_bit_field_1(2*(4*i+j)+1 downto 2*(4*i+j)),
-              o_value_unmasked  => open
+              o_value_masked    => open
             );
         end generate;
       end block;
@@ -2589,7 +2589,7 @@ begin
               i_value           => (others => '0'),
               i_mask            => (others => '1'),
               o_value           => o_register_10_bit_field_2(2*(4*i+j)+1 downto 2*(4*i+j)),
-              o_value_unmasked  => open
+              o_value_masked    => open
             );
         end generate;
       end block;
@@ -2678,7 +2678,7 @@ begin
                 i_value           => (others => '0'),
                 i_mask            => (others => '1'),
                 o_value           => o_register_11_bit_field_0(8*(16*i+4*j+k)+7 downto 8*(16*i+4*j+k)),
-                o_value_unmasked  => open
+                o_value_masked    => open
               );
           end generate;
         end block;
@@ -2712,7 +2712,7 @@ begin
                 i_value           => (others => '0'),
                 i_mask            => (others => '1'),
                 o_value           => o_register_11_bit_field_1(8*(16*i+4*j+k)+7 downto 8*(16*i+4*j+k)),
-                o_value_unmasked  => open
+                o_value_masked    => open
               );
           end generate;
         end block;
@@ -2794,7 +2794,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_12_bit_field_0,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_1: block
@@ -2825,7 +2825,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_12_bit_field_1,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
   end block;
@@ -2909,7 +2909,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_13_bit_field_0,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_1: block
@@ -2949,7 +2949,7 @@ begin
           i_value           => i_register_13_bit_field_1,
           i_mask            => (others => '1'),
           o_value           => open,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_2: block
@@ -2989,7 +2989,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_13_bit_field_2,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_3: block
@@ -3029,7 +3029,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_13_bit_field_3,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_4: block
@@ -3069,7 +3069,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_13_bit_field_4,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_5: block
@@ -3109,7 +3109,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_13_bit_field_5,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_6: block
@@ -3149,7 +3149,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_13_bit_field_6,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_7: block
@@ -3189,7 +3189,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_13_bit_field_7,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
     g_bit_field_8: block
@@ -3229,7 +3229,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_13_bit_field_8,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
   end block;
@@ -3400,7 +3400,7 @@ begin
           i_value           => i_register_15_bit_field_0,
           i_mask            => (others => '1'),
           o_value           => open,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
   end block;
@@ -3476,7 +3476,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_16_bit_field_0,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
   end block;
@@ -3551,7 +3551,7 @@ begin
           i_value           => (others => '0'),
           i_mask            => (others => '1'),
           o_value           => o_register_17_bit_field_0,
-          o_value_unmasked  => open
+          o_value_masked    => open
         );
     end block;
   end block;

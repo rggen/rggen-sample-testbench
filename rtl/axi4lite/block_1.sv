@@ -108,7 +108,7 @@ module block_1
           .i_value            ('0),
           .i_mask             ('1),
           .o_value            (o_register_file_0_register_0_bit_field_0),
-          .o_value_unmasked   ()
+          .o_value_masked     ()
         );
       end
     end
@@ -152,7 +152,7 @@ module block_1
           .i_value            ('0),
           .i_mask             ('1),
           .o_value            (o_register_file_0_register_1_bit_field_0),
-          .o_value_unmasked   ()
+          .o_value_masked     ()
         );
       end
     end
@@ -205,7 +205,7 @@ module block_1
             .i_value            ('0),
             .i_mask             ('1),
             .o_value            (o_register_file_1_register_0_bit_field_0[i]),
-            .o_value_unmasked   ()
+            .o_value_masked     ()
           );
         end
       end
@@ -257,7 +257,7 @@ module block_1
             .i_value            ('0),
             .i_mask             ('1),
             .o_value            (o_register_file_1_register_1_bit_field_0[i]),
-            .o_value_unmasked   ()
+            .o_value_masked     ()
           );
         end
       end
@@ -313,7 +313,7 @@ module block_1
                     .i_value            ('0),
                     .i_mask             ('1),
                     .o_value            (o_register_file_2_register_file_0_register_0_bit_field_0[i][j][k][l]),
-                    .o_value_unmasked   ()
+                    .o_value_masked     ()
                   );
                 end
               end
@@ -342,7 +342,7 @@ module block_1
                     .i_value            ('0),
                     .i_mask             ('1),
                     .o_value            (o_register_file_2_register_file_0_register_0_bit_field_1[i][j][k][l]),
-                    .o_value_unmasked   ()
+                    .o_value_masked     ()
                   );
                 end
               end
@@ -371,7 +371,7 @@ module block_1
                     .i_value            ('0),
                     .i_mask             ('1),
                     .o_value            (o_register_file_2_register_file_0_register_0_bit_field_2[i][j][k][l]),
-                    .o_value_unmasked   ()
+                    .o_value_masked     ()
                   );
                 end
               end
@@ -420,7 +420,7 @@ module block_1
                 .i_value            ('0),
                 .i_mask             ('1),
                 .o_value            (o_register_file_2_register_file_0_register_1_bit_field_0[i][j]),
-                .o_value_unmasked   ()
+                .o_value_masked     ()
               );
             end
           end

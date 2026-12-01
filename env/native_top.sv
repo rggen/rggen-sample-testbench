@@ -49,7 +49,7 @@ module top;
   logic [3:0]                   register_4_bit_field_0;
   logic [3:0]                   register_4_bit_field_1_set;
   logic [3:0]                   register_4_bit_field_1;
-  logic [3:0]                   register_4_bit_field_1_unmasked;
+  logic [3:0]                   register_4_bit_field_1_masked;
   logic [3:0]                   register_4_bit_field_3_clear;
   logic [3:0]                   register_4_bit_field_3;
   logic                         register_5_bit_field_0_clear;
@@ -73,12 +73,12 @@ module top;
   logic [3:0]                   register_6_bit_field_0;
   logic [3:0]                   register_6_bit_field_1_set;
   logic [3:0]                   register_6_bit_field_1;
-  logic [3:0]                   register_6_bit_field_1_unmasked;
+  logic [3:0]                   register_6_bit_field_1_masked;
   logic [3:0]                   register_6_bit_field_3_set;
   logic [3:0]                   register_6_bit_field_3;
   logic [3:0]                   register_6_bit_field_4_set;
   logic [3:0]                   register_6_bit_field_4;
-  logic [3:0]                   register_6_bit_field_4_unmasked;
+  logic [3:0]                   register_6_bit_field_4_masked;
   logic [3:0]                   register_6_bit_field_6_clear;
   logic [3:0]                   register_6_bit_field_6;
   logic [3:0]                   register_6_bit_field_7_clear;
@@ -254,7 +254,7 @@ module top;
     .o_register_4_bit_field_0                   (register_4_bit_field_0                   ),
     .i_register_4_bit_field_1_set               (register_4_bit_field_1_set               ),
     .o_register_4_bit_field_1                   (register_4_bit_field_1                   ),
-    .o_register_4_bit_field_1_unmasked          (register_4_bit_field_1_unmasked          ),
+    .o_register_4_bit_field_1_masked            (register_4_bit_field_1_masked            ),
     .i_register_4_bit_field_3_clear             (register_4_bit_field_3_clear             ),
     .o_register_4_bit_field_3                   (register_4_bit_field_3                   ),
     .i_register_5_bit_field_0_clear             (register_5_bit_field_0_clear             ),
@@ -280,12 +280,12 @@ module top;
     .o_register_6_bit_field_0                   (register_6_bit_field_0                   ),
     .i_register_6_bit_field_1_set               (register_6_bit_field_1_set               ),
     .o_register_6_bit_field_1                   (register_6_bit_field_1                   ),
-    .o_register_6_bit_field_1_unmasked          (register_6_bit_field_1_unmasked          ),
+    .o_register_6_bit_field_1_masked            (register_6_bit_field_1_masked            ),
     .i_register_6_bit_field_3_set               (register_6_bit_field_3_set               ),
     .o_register_6_bit_field_3                   (register_6_bit_field_3                   ),
     .i_register_6_bit_field_4_set               (register_6_bit_field_4_set               ),
     .o_register_6_bit_field_4                   (register_6_bit_field_4                   ),
-    .o_register_6_bit_field_4_unmasked          (register_6_bit_field_4_unmasked          ),
+    .o_register_6_bit_field_4_masked            (register_6_bit_field_4_masked            ),
     .i_register_6_bit_field_6_clear             (register_6_bit_field_6_clear             ),
     .o_register_6_bit_field_6                   (register_6_bit_field_6                   ),
     .i_register_6_bit_field_7_clear             (register_6_bit_field_7_clear             ),

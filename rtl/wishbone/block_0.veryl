@@ -44,7 +44,7 @@ pub module block_0 #(
   o_register_4_bit_field_0: output logic<4>,
   i_register_4_bit_field_1_set: input logic<4>,
   o_register_4_bit_field_1: output logic<4>,
-  o_register_4_bit_field_1_unmasked: output logic<4>,
+  o_register_4_bit_field_1_masked: output logic<4>,
   i_register_4_bit_field_3_clear: input logic<4>,
   o_register_4_bit_field_3: output logic<4>,
   i_register_5_bit_field_0_clear: input logic,
@@ -70,12 +70,12 @@ pub module block_0 #(
   o_register_6_bit_field_0: output logic<4>,
   i_register_6_bit_field_1_set: input logic<4>,
   o_register_6_bit_field_1: output logic<4>,
-  o_register_6_bit_field_1_unmasked: output logic<4>,
+  o_register_6_bit_field_1_masked: output logic<4>,
   i_register_6_bit_field_3_set: input logic<4>,
   o_register_6_bit_field_3: output logic<4>,
   i_register_6_bit_field_4_set: input logic<4>,
   o_register_6_bit_field_4: output logic<4>,
-  o_register_6_bit_field_4_unmasked: output logic<4>,
+  o_register_6_bit_field_4_masked: output logic<4>,
   i_register_6_bit_field_6_clear: input logic<4>,
   o_register_6_bit_field_6: output logic<4>,
   i_register_6_bit_field_7_clear: input logic<4>,
@@ -655,13 +655,13 @@ pub module block_0 #(
         HW_SET:           true,
         EXTERNAL_MASK:    false
       )(
-        i_clk:            i_clk,
-        i_rst:            i_rst,
-        bit_field_if:     bit_field_sub_if,
-        i_hw_set:         i_register_4_bit_field_0_set,
-        i_mask:           '1,
-        o_value:          o_register_4_bit_field_0,
-        o_value_unmasked: _
+        i_clk:          i_clk,
+        i_rst:          i_rst,
+        bit_field_if:   bit_field_sub_if,
+        i_hw_set:       i_register_4_bit_field_0_set,
+        i_mask:         '1,
+        o_value:        o_register_4_bit_field_0,
+        o_value_masked: _
       );
     }
     :g_bit_field_1 {
@@ -683,13 +683,13 @@ pub module block_0 #(
         HW_SET:           true,
         EXTERNAL_MASK:    true
       )(
-        i_clk:            i_clk,
-        i_rst:            i_rst,
-        bit_field_if:     bit_field_sub_if,
-        i_hw_set:         i_register_4_bit_field_1_set,
-        i_mask:           register_if[0].value[0+:4],
-        o_value:          o_register_4_bit_field_1,
-        o_value_unmasked: o_register_4_bit_field_1_unmasked
+        i_clk:          i_clk,
+        i_rst:          i_rst,
+        bit_field_if:   bit_field_sub_if,
+        i_hw_set:       i_register_4_bit_field_1_set,
+        i_mask:         register_if[0].value[0+:4],
+        o_value:        o_register_4_bit_field_1,
+        o_value_masked: o_register_4_bit_field_1_masked
       );
     }
     :g_bit_field_2 {
@@ -1084,13 +1084,13 @@ pub module block_0 #(
         HW_SET:           true,
         EXTERNAL_MASK:    false
       )(
-        i_clk:            i_clk,
-        i_rst:            i_rst,
-        bit_field_if:     bit_field_sub_if,
-        i_hw_set:         i_register_6_bit_field_0_set,
-        i_mask:           '1,
-        o_value:          o_register_6_bit_field_0,
-        o_value_unmasked: _
+        i_clk:          i_clk,
+        i_rst:          i_rst,
+        bit_field_if:   bit_field_sub_if,
+        i_hw_set:       i_register_6_bit_field_0_set,
+        i_mask:         '1,
+        o_value:        o_register_6_bit_field_0,
+        o_value_masked: _
       );
     }
     :g_bit_field_1 {
@@ -1112,13 +1112,13 @@ pub module block_0 #(
         HW_SET:           true,
         EXTERNAL_MASK:    true
       )(
-        i_clk:            i_clk,
-        i_rst:            i_rst,
-        bit_field_if:     bit_field_sub_if,
-        i_hw_set:         i_register_6_bit_field_1_set,
-        i_mask:           register_if[0].value[0+:4],
-        o_value:          o_register_6_bit_field_1,
-        o_value_unmasked: o_register_6_bit_field_1_unmasked
+        i_clk:          i_clk,
+        i_rst:          i_rst,
+        bit_field_if:   bit_field_sub_if,
+        i_hw_set:       i_register_6_bit_field_1_set,
+        i_mask:         register_if[0].value[0+:4],
+        o_value:        o_register_6_bit_field_1,
+        o_value_masked: o_register_6_bit_field_1_masked
       );
     }
     :g_bit_field_2 {
@@ -1164,13 +1164,13 @@ pub module block_0 #(
         HW_SET:           true,
         EXTERNAL_MASK:    false
       )(
-        i_clk:            i_clk,
-        i_rst:            i_rst,
-        bit_field_if:     bit_field_sub_if,
-        i_hw_set:         i_register_6_bit_field_3_set,
-        i_mask:           '1,
-        o_value:          o_register_6_bit_field_3,
-        o_value_unmasked: _
+        i_clk:          i_clk,
+        i_rst:          i_rst,
+        bit_field_if:   bit_field_sub_if,
+        i_hw_set:       i_register_6_bit_field_3_set,
+        i_mask:         '1,
+        o_value:        o_register_6_bit_field_3,
+        o_value_masked: _
       );
     }
     :g_bit_field_4 {
@@ -1192,13 +1192,13 @@ pub module block_0 #(
         HW_SET:           true,
         EXTERNAL_MASK:    true
       )(
-        i_clk:            i_clk,
-        i_rst:            i_rst,
-        bit_field_if:     bit_field_sub_if,
-        i_hw_set:         i_register_6_bit_field_4_set,
-        i_mask:           register_if[0].value[0+:4],
-        o_value:          o_register_6_bit_field_4,
-        o_value_unmasked: o_register_6_bit_field_4_unmasked
+        i_clk:          i_clk,
+        i_rst:          i_rst,
+        bit_field_if:   bit_field_sub_if,
+        i_hw_set:       i_register_6_bit_field_4_set,
+        i_mask:         register_if[0].value[0+:4],
+        o_value:        o_register_6_bit_field_4,
+        o_value_masked: o_register_6_bit_field_4_masked
       );
     }
     :g_bit_field_5 {
@@ -1466,13 +1466,13 @@ pub module block_0 #(
         HW_SET:           true,
         EXTERNAL_MASK:    false
       )(
-        i_clk:            i_clk,
-        i_rst:            i_rst,
-        bit_field_if:     bit_field_sub_if,
-        i_hw_set:         i_register_8_bit_field_0_set,
-        i_mask:           '1,
-        o_value:          o_register_8_bit_field_0,
-        o_value_unmasked: _
+        i_clk:          i_clk,
+        i_rst:          i_rst,
+        bit_field_if:   bit_field_sub_if,
+        i_hw_set:       i_register_8_bit_field_0_set,
+        i_mask:         '1,
+        o_value:        o_register_8_bit_field_0,
+        o_value_masked: _
       );
     }
     :g_bit_field_1 {
@@ -1519,13 +1519,13 @@ pub module block_0 #(
         HW_SET:           true,
         EXTERNAL_MASK:    false
       )(
-        i_clk:            i_clk,
-        i_rst:            i_rst,
-        bit_field_if:     bit_field_sub_if,
-        i_hw_set:         i_register_8_bit_field_2_set,
-        i_mask:           '1,
-        o_value:          o_register_8_bit_field_2,
-        o_value_unmasked: _
+        i_clk:          i_clk,
+        i_rst:          i_rst,
+        bit_field_if:   bit_field_sub_if,
+        i_hw_set:       i_register_8_bit_field_2_set,
+        i_mask:         '1,
+        o_value:        o_register_8_bit_field_2,
+        o_value_masked: _
       );
     }
     :g_bit_field_3 {
