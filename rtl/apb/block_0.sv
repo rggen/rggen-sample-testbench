@@ -90,6 +90,7 @@ module block_0
   output logic [1:0] o_register_5_bit_field_9,
   output logic [1:0] o_register_5_bit_field_10,
   output logic [1:0] o_register_5_bit_field_11,
+  output logic o_register_6_irq,
   input logic [3:0] i_register_6_bit_field_0_set,
   output logic [3:0] o_register_6_bit_field_0,
   input logic [3:0] i_register_6_bit_field_1_set,
@@ -1119,6 +1120,15 @@ module block_0
       .i_rst_n      (i_rst_n),
       .register_if  (register_if[6]),
       .bit_field_if (bit_field_if)
+    );
+    rggen_interrupt #(
+      .WIDTH        (64),
+      .SOURCE_BITS  (64'h00000000000ff000)
+    ) u_irq (
+      .i_clk    (i_clk),
+      .i_rst_n  (i_rst_n),
+      .i_source (bit_field_if.value),
+      .o_irq    (o_register_6_irq)
     );
     if (1) begin : g_bit_field_0
       localparam bit [3:0] INITIAL_VALUE = 4'h0;

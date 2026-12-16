@@ -81,6 +81,7 @@ entity block_0 is
     o_register_5_bit_field_9: out std_logic_vector(1 downto 0);
     o_register_5_bit_field_10: out std_logic_vector(1 downto 0);
     o_register_5_bit_field_11: out std_logic_vector(1 downto 0);
+    o_register_6_irq: out std_logic;
     i_register_6_bit_field_0_set: in std_logic_vector(3 downto 0);
     o_register_6_bit_field_0: out std_logic_vector(3 downto 0);
     i_register_6_bit_field_1_set: in std_logic_vector(3 downto 0);
@@ -1501,6 +1502,17 @@ begin
         o_bit_field_write_data  => bit_field_write_data,
         i_bit_field_read_data   => bit_field_read_data,
         i_bit_field_value       => bit_field_value
+      );
+    u_irq: entity work.rggen_interrupt
+      generic map (
+        WIDTH       => 64,
+        SOURCE_BITS => x"00000000000ff000"
+      )
+      port map (
+        i_clk    => i_clk,
+        i_rst_n  => i_rst_n,
+        i_source => bit_field_value,
+        o_irq    => o_register_6_irq
       );
     g_bit_field_0: block
     begin

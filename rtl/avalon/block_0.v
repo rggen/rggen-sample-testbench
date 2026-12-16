@@ -75,6 +75,7 @@ module block_0 #(
   output [1:0] o_register_5_bit_field_9,
   output [1:0] o_register_5_bit_field_10,
   output [1:0] o_register_5_bit_field_11,
+  output o_register_6_irq,
   input [3:0] i_register_6_bit_field_0_set,
   output [3:0] o_register_6_bit_field_0,
   input [3:0] i_register_6_bit_field_1_set,
@@ -1331,6 +1332,15 @@ module block_0 #(
       .o_bit_field_write_data   (w_bit_field_write_data),
       .i_bit_field_read_data    (w_bit_field_read_data),
       .i_bit_field_value        (w_bit_field_value)
+    );
+    rggen_interrupt #(
+      .WIDTH        (64),
+      .SOURCE_BITS  (64'h00000000000ff000)
+    ) u_irq (
+      .i_clk    (i_clk),
+      .i_rst_n  (i_rst_n),
+      .i_source (w_bit_field_value),
+      .o_irq    (o_register_6_irq)
     );
     if (1) begin : g_bit_field_0
       rggen_bit_field #(
